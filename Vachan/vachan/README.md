@@ -21,9 +21,9 @@ a forwarded message or a voice-note transcript into **Inbox** to see the
 extractor work on your data.
 
 No server, no build step, no `npm install`. This is the path that works even when
-your toolchain doesn't — and it can check itself: **Agent team → Run the test
-suite** executes 27 assertions against throwaway data and reports pass/fail in
-the page.
+your toolchain doesn't — and it can check itself: **sliders menu → Agent team →
+Run the test suite** executes 33 cases against throwaway data and reports
+pass/fail in the page.
 
 **2. The Python pipeline — standard library only**
 
@@ -122,8 +122,8 @@ statements. Nothing about the local build changes if you never connect one.
 
 ## Verification
 
-The browser build carries its own test suite: **Agent team → Run the test
-suite**. It covers Hinglish date parsing, the extractor's rules, closing,
+The browser build carries its own test suite: **sliders menu → Agent team → Run
+the test suite**. It covers Hinglish date parsing, the extractor's rules, closing,
 de-duplication, aging, the chasing loop, the score formula and the data-safety
 paths (migration, import validation, SQL export). Each case runs against
 throwaway state and the runner restores yours afterwards, so it is safe on real
